@@ -94,10 +94,6 @@ Power BI question analysis
 
 Movie Rental Project MECE.docx
 
-Project planning document
-
-Movie_Rental_Analytics_PPT.pptx
-
 Project presentation
 
 Movie Rental Analytics MECE.pdf
