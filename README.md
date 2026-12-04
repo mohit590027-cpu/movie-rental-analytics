@@ -2,7 +2,7 @@ Movie Rental Analytics
 
 Project Overview
 
-Movie Rental Analytics is a data analysis project based on the Sakila DVD Rental Store Database. The project focuses on understanding customer behaviour, film rental trends, revenue generation, staff performance and store operations.
+Movie Rental Analytics is a data analysis project based on the Sakila DVD Rental Store Database. The project focuses on understanding customer behaviour, film rental trends, revenue generation, staff performance, and store operations.
 
 Project Objectives
 
@@ -60,18 +60,50 @@ Tuesday was the busiest rental day.
 
 Customer rental patterns and category preferences varied across stores.
 
+Excel EDA Navigator
+
+The Excel workbook includes an interactive EDA Navigator with:
+
+Complete Sakila database tables organized into separate worksheets.
+
+EDA Questions from Q1 to Q15.
+
+Clickable hyperlinks to navigate between question sheets.
+
+Back to Navigator links for easy navigation.
+
+SQL analysis results organized in separate worksheets.
+
 Project Files
 
-Movie Rental project.xlsx – EDA analysis workbook
+File
 
-Movie_Rental_Analytics_PowerBI_Dashboard.pbix – Power BI dashboard
+Description
 
-Movie_Rental_Analytics_PowerBI_Question-Ans.pbix – Power BI question analysis
+Movie Rental project.xlsx
 
-Movie Rental Project MECE.docx – Project planning document
+Database and EDA analysis workbook
 
-Movie_Rental_Analytics_PPT.pptx – Project presentation
+Movie_Rental_Analytics_PowerBI_Dashboard.pbix
+
+Power BI dashboard
+
+Movie_Rental_Analytics_PowerBI_Question-Ans.pbix
+
+Power BI question analysis
+
+Movie Rental Project MECE.docx
+
+Project planning document
+
+Movie_Rental_Analytics_PPT.pptx
+
+Project presentation
+
+Movie Rental Analytics MECE.pdf
+
+Project report
 
 Conclusion
 
-This project helped analyse movie rental business data and identify useful patterns related to customers, films, revenue and store operations. The findings can support better business decisions and inventory planning.
+This project helped analyse movie rental business data and identify useful patterns related to customers, films, revenue, and store operations. The findings can support better business decisions and inventory planning.
